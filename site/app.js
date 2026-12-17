@@ -38,7 +38,9 @@ async function carregar(){
   const texto = async k => {
     if (!aoVivo) return (window.DADOS_EXEMPLO || {})[k] || '';
     if (!src[k]) return '';
-    const r = await fetch(src[k], {cache:'no-store'});
+    // Se colarem o link da página (pubhtml), troca pelo link do CSV.
+    const url = src[k].replace('/pubhtml', '/pub').replace(/&output=\w+/, '') + '&output=csv';
+    const r = await fetch(url, {cache:'no-store'});
     if (!r.ok) throw new Error(k);
     return r.text();
   };
