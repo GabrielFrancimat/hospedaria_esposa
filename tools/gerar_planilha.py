@@ -31,6 +31,8 @@ sheets = {
   ["taxa_pessoa_extra",100,"Valor por pessoa acima de hospedes_inclusos (aba Opcoes)"],
   ["taxa_pessoa_extra_cobranca","por diária","por diária ou por estadia"],
   ["limite_diarias_site",30,"Acima disso o site não calcula: o valor é combinado no WhatsApp"],
+  ["localizacao","Centro de Fortaleza, perto da Beira-Mar","Texto curto sobre a localização, mostrado no rodapé"],
+  ["mapa_link","","Link do Google Maps (abra o Maps, toque em Compartilhar e copie). Vazio = não mostra"],
   ["destaques","Sem taxa de limpeza; Aceita crianças e bebês; Chegada a qualquer hora","Itens separados por ponto e vírgula, mostrados no topo"],
  ]),
  "Textos": (["secao","titulo","texto"], [
@@ -60,7 +62,7 @@ for name,(head,rows) in sheets.items():
     s=io.StringIO(); w=csv.writer(s, lineterminator="\n"); w.writerow(head)
     for r in rows: w.writerow([disp(v,h) for v,h in zip(r,head)])
     demo[name]=s.getvalue()
-open("/mnt/project-files/landing-page/site/dados-exemplo.js","w").write(
+open("site/dados-exemplo.js","w").write(
  "// Dados de exemplo, gerados a partir do modelo da planilha. Usados só enquanto config.js não tiver os links da planilha.\nwindow.DADOS_EXEMPLO = "+json.dumps(demo,ensure_ascii=False,indent=1)+";\n")
 # xlsx
 wb=Workbook(); ws=wb.active; ws.title="Leia-me"
@@ -117,5 +119,5 @@ for name,(head,rows) in sheets.items():
         dv=DataValidation(type="list",formula1='"por diária,por estadia"'); s.add_data_validation(dv); dv.add(f"{col}2:{col}200")
     if name=="Textos":
         dv=DataValidation(type="list",formula1='"regras,quarto,cancelamento,faq"'); s.add_data_validation(dv); dv.add("A2:A500")
-wb.save("/mnt/project-files/landing-page/planilha-modelo-temporada.xlsx")
+wb.save("planilha-modelo-temporada.xlsx")
 print("ok")

@@ -233,6 +233,11 @@ function renderConteudo(){
   $('#fatos').innerHTML = fatos.map(f => `<li>${esc(f)}</li>`).join('');
   $('#horarios').textContent = [c.checkin && `Check-in a partir das ${c.checkin}.`, c.checkout && `Check-out até ${c.checkout}.`, 'A saída não conta como diária.'].filter(Boolean).join(' ');
   const n = wppNumero();
+  // Localização (opcional): só aparece se a aba Config tiver mapa_link.
+  if (c.mapa_link){
+    const loc = $('#localizacao'); loc.hidden = false;
+    loc.innerHTML = `${esc(c.localizacao || 'Como chegar')} · <a href="${esc(c.mapa_link)}" target="_blank" rel="noopener">Ver no Google Maps</a>`;
+  }
   if (n){ $('#contato-wpp').href = `https://wa.me/${n}`; $('#contato-wpp').textContent = n.length === 13 ? `(${n.slice(2,4)}) ${n.slice(4,9)}-${n.slice(9)}` : n; }
 
   $('#lista-opcoes').innerHTML = D.opcoes.map(o => {

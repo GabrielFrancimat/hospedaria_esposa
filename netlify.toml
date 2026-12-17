@@ -1,0 +1,11 @@
+# Configuração do Netlify: diz qual pasta do repositório é o site.
+# Não há etapa de build: os arquivos são publicados como estão.
+[build]
+  publish = "site"
+
+# Os arquivos de código são revalidados a cada visita, para mudanças
+# aparecerem logo depois do push.
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
