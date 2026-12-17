@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Luiza Temporada</title>
+<meta name="claude:search" content="Landing page de aluguel por temporada de um apartamento no centro de Fortaleza, perto da Beira-Mar, com opção de quarto ou casa toda. O visitante escolhe datas, hóspedes e extras, vê o total na hora, monta um carrinho e envia o pedido pelo WhatsApp. Visual de praia em azul-petróleo, turquesa, areia e coral, com ilustração do mar e do prédio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a href="#inicio" class="logo" aria-label="Início">
+      <svg viewBox="0 0 40 28" width="40" height="28" aria-hidden="true"><circle cx="28" cy="10" r="7" fill="#E76F51"/><path d="M2 20c5-5 9-5 13 0s8 5 13 0 8-5 10-2" fill="none" stroke="#2A9D8F" stroke-width="3.5" stroke-linecap="round"/></svg>
+      <span id="nome-negocio">Ana Luiza Temporada</span>
+    </a>
+    <nav class="scroll">
+      <a href="#opcoes">Opções</a><a href="#reservar">Reservar</a><a href="#regras">Regras</a><a href="#duvidas">Dúvidas</a>
+      <a href="#pedido" class="cart-link">Pedido <b id="cart-count">0</b></a>
+    </nav>
+  </div>
+</header>
+
+<div id="aviso" class="aviso" hidden></div>
+
+<section id="inicio" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="local">Centro de Fortaleza · perto da Beira-Mar</p>
+      <h1 id="titulo">Seu cantinho no centro de Fortaleza, perto da Beira-Mar</h1>
+      <p id="subtitulo" class="lead">Alugue um quarto ou o apartamento todo. Escolha as datas, veja o valor na hora e envie o pedido pelo WhatsApp.</p>
+      <div class="acoes"><a class="btn" href="#reservar">Ver preços e datas</a><a class="btn ghost" href="#opcoes">Conhecer o apartamento</a></div>
+      <ul id="fatos" class="fatos"></ul>
+    </div>
+    <svg class="cena" viewBox="0 0 600 460" role="img" aria-label="Ilustração do prédio perto do mar, com sol, coqueiro e jangada">
+      <rect width="600" height="460" fill="#F4EBDD"/>
+      <circle cx="455" cy="110" r="62" fill="#E76F51"/>
+      <rect y="250" width="600" height="210" fill="#2A9D8F"/>
+      <path d="M0 268c40-14 80-14 120 0s80 14 120 0 80-14 120 0 80 14 120 0 80-14 120 0" fill="none" stroke="#F4EBDD" stroke-width="5" opacity=".7"/>
+      <path d="M0 312c40-12 80-12 120 0s80 12 120 0 80-12 120 0 80 12 120 0 80-12 120 0" fill="none" stroke="#0E4D5C" stroke-width="4" opacity=".35"/>
+      <path d="M0 395 Q300 350 600 400 V460 H0Z" fill="#E9D8BC"/>
+      <g transform="translate(70 70)">
+        <rect width="150" height="330" rx="4" fill="#0E4D5C"/>
+        <g fill="#F4EBDD">
+          <rect x="18" y="22" width="30" height="24" rx="2"/><rect x="60" y="22" width="30" height="24" rx="2"/><rect x="102" y="22" width="30" height="24" rx="2"/>
+          <rect x="18" y="66" width="30" height="24" rx="2"/><rect x="60" y="66" width="30" height="24" rx="2"/><rect x="102" y="66" width="30" height="24" rx="2"/>
+          <rect x="18" y="110" width="30" height="24" rx="2"/><rect x="102" y="110" width="30" height="24" rx="2"/>
+          <rect x="18" y="154" width="30" height="24" rx="2"/><rect x="60" y="154" width="30" height="24" rx="2"/><rect x="102" y="154" width="30" height="24" rx="2"/>
+          <rect x="18" y="198" width="30" height="24" rx="2"/><rect x="60" y="198" width="30" height="24" rx="2"/>
+          <rect x="18" y="242" width="30" height="24" rx="2"/><rect x="60" y="242" width="30" height="24" rx="2"/><rect x="102" y="242" width="30" height="24" rx="2"/>
+        </g>
+        <rect x="60" y="110" width="30" height="24" rx="2" fill="#E76F51"/>
+        <rect x="55" y="290" width="40" height="40" fill="#F4EBDD"/>
+      </g>
+      <g transform="translate(330 250)">
+        <path d="M10 0 L30 -120 L30 0Z" fill="#F4EBDD" stroke="#0E4D5C" stroke-width="3"/>
+        <path d="M30 -120 L72 -10 L30 -4Z" fill="#fff" stroke="#0E4D5C" stroke-width="3"/>
+        <path d="M-6 4 H86 L74 18 H6Z" fill="#0E4D5C"/>
+      </g>
+      <g stroke="#0E4D5C" stroke-width="7" stroke-linecap="round" fill="none">
+        <path d="M545 400 Q535 300 520 230"/>
+      </g>
+      <g fill="#0E4D5C">
+        <path d="M520 230 q-50 -20 -80 10 q40 -8 80 -10z"/><path d="M520 230 q40 -40 80 -20 q-45 0 -80 20z"/>
+        <path d="M520 230 q-20 -45 -5 -75 q0 40 5 75z"/><path d="M520 230 q30 -10 55 25 q-30 -15 -55 -25z"/>
+      </g>
+      <circle cx="515" cy="240" r="7" fill="#7a5a2e"/><circle cx="527" cy="238" r="7" fill="#7a5a2e"/>
+    </svg>
+  </div>
+</section>
+
+<section id="opcoes" class="band">
+  <div class="wrap">
+    <h2>Duas formas de ficar</h2>
+    <p class="sub">É o mesmo apartamento: você escolhe se quer só o quarto ou o espaço todo, sem a suíte dos anfitriões.</p>
+    <div id="lista-opcoes" class="cards"></div>
+    <p class="nota">Fotos de exemplo: as fotos reais entram em breve.</p>
+  </div>
+</section>
+
+<section id="reservar" class="band escuro">
+  <div class="wrap reserva">
+    <form id="form" class="painel" novalidate>
+      <h2>Monte sua estadia</h2>
+      <label>Opção<select id="f-opcao"></select></label>
+      <div class="duas">
+        <label>Entrada<input type="date" id="f-entrada"></label>
+        <label>Saída<input type="date" id="f-saida"></label>
+      </div>
+      <label>Hóspedes<input type="number" id="f-hospedes" min="1" value="1" inputmode="numeric"></label>
+      <fieldset id="f-extras"></fieldset>
+      <div id="f-resumo" class="resumo" aria-live="polite"></div>
+      <div class="acoes"><button class="btn" id="f-add" type="submit">Adicionar ao pedido</button><button class="btn ghost" id="f-cancel" type="button" hidden>Cancelar edição</button></div>
+    </form>
+    <div class="lado">
+      <h3>Datas especiais</h3>
+      <p class="sub">Nessas noites vale o preço do evento no lugar da diária padrão.</p>
+      <div id="eventos" class="eventos"></div>
+      <p id="horarios" class="horarios"></p>
+    </div>
+  </div>
+</section>
+
+<section id="pedido" class="band">
+  <div class="wrap">
+    <h2>Seu pedido</h2>
+    <div id="cart-list" class="cart"></div>
+    <div class="cart-foot">
+      <p class="total">Total estimado <b id="cart-total">R$ 0,00</b></p>
+      <a id="cart-send" class="btn wpp" href="#" target="_blank" rel="noopener">Enviar pedido pelo WhatsApp</a>
+    </div>
+    <p class="nota">O pedido não é uma reserva confirmada. Conferimos a disponibilidade e respondemos pelo WhatsApp.</p>
+  </div>
+</section>
+
+<section id="regras" class="band areia">
+  <div class="wrap">
+    <h2>Regras da casa</h2>
+    <div id="lista-regras" class="regras"></div>
+    <div class="duas-col">
+      <div><h3>Se você alugar só o quarto</h3><div id="lista-quarto"></div></div>
+      <div><h3>Cancelamento</h3><div id="lista-cancelamento"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas" class="band">
+  <div class="wrap estreito">
+    <h2>Dúvidas frequentes</h2>
+    <div id="lista-faq"></div>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p><b id="nome-rodape">Ana Luiza Temporada</b> · Centro de Fortaleza, perto da Beira-Mar</p>
+    <p>WhatsApp: <a id="contato-wpp" href="https://wa.me/5585996556532" target="_blank" rel="noopener">(85) 99655-6532</a></p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="dados-exemplo.js"></script>
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
