@@ -11,5 +11,8 @@ window.SITE_CONFIG = {
     Textos: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSBAoEIqwDROrZzXkc7DI3h5OL0GlZrwZjPyjBsDrt5N76h5aXtvY2V2nvSHOWSpQ/pub?gid=689284002&single=true&output=csv'
   },
   // Usado no aviso de erro, caso a planilha não carregue.
-  whatsappReserva: '5585996556532'
+  whatsappReserva: '5585996556532',
+
+  localizacao: "Centro de Fortaleza, a 10 minutos da Beira-Mar",
+  map_link: 'https://share.google/BdDBX2fn3yWjTybvI'
 };
