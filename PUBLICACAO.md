@@ -6,7 +6,7 @@
 2. Clique em **Add new project** > **Import an existing project** > **GitHub**.
 3. Autorize o Netlify e escolha o repositório **hospedaria_esposa**.
 4. Na tela de configuração, deixe tudo como está. O arquivo `netlify.toml` já diz que o site fica na pasta `site` e que não há build. Clique em **Deploy**.
-5. Em **Project configuration** > **Change project name**, escreva `analuizatemporada`. O endereço vira https://analuizatemporada.netlify.app.
+5. Em **Project configuration** > **Change project name**, escreva `analuizatemporada`. O endereço vira https://analuizahospedagem.netlify.app
 
 Se esse nome já estiver em uso, escolha outro e troque o endereço em 3 lugares: `site/index.html` (linhas `canonical`, `og:url` e `og:image`), `site/robots.txt` e `site/sitemap.xml`.
 
@@ -17,7 +17,7 @@ A partir daí, cada `git push` na branch main atualiza o site sozinho em cerca d
 ## 2. Google Search Console (aparecer na busca)
 
 1. Entre em https://search.google.com/search-console e clique em **Adicionar propriedade**.
-2. Escolha **Prefixo do URL** e cole `https://analuizatemporada.netlify.app/`.
+2. Escolha **Prefixo do URL** e cole `https://analuizahospedagem.netlify.app/`.
 3. Para verificar, escolha **Tag HTML**. O Google mostra uma linha como `<meta name="google-site-verification" content="...">`. Cole essa linha no `site/index.html`, logo abaixo do `<title>`, faça commit e push, espere o Netlify publicar e clique em **Verificar**.
 4. No menu **Sitemaps**, envie `sitemap.xml`.
 5. Em **Inspeção de URL**, cole o endereço do site e clique em **Solicitar indexação**.
