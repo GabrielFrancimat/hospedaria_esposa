@@ -283,7 +283,7 @@ function renderConteudo(){
   }
 }
 
-document.addEventListener('click', e => {
+document.addEventListener('click', e => {x
   const id = e.target.closest('[data-escolher]')?.dataset.escolher;
   if (id && D){ fOp.value = id; montarExtras(); atualizarResumo(); }
 });
